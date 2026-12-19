@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wearventory: a web wardrobe for Second Life</title>
-<meta name="description" content="A non-commercial proof of concept for the draft Companion App Protocol: your Second Life wardrobe in any browser, in sync with your inventory.">
+<title>Wearventory: a showcase for the Companion App Protocol</title>
+<meta name="description" content="A non-public demonstration of the draft Companion App Protocol for Second Life viewers: a web wardrobe that shows what apps could do once viewers support the protocol.">
 <meta name="theme-color" content="#0c0a09">
 <meta name="color-scheme" content="dark">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://wearventory.app/">
-<meta property="og:title" content="Wearventory: a web wardrobe for Second Life">
-<meta property="og:description" content="A non-commercial proof of concept for the draft Companion App Protocol.">
+<meta property="og:title" content="Wearventory: a showcase for the Companion App Protocol">
+<meta property="og:description" content="A non-public demonstration of the draft Companion App Protocol for Second Life viewers.">
 <link rel="canonical" href="https://wearventory.app/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
@@ -34,31 +34,31 @@
 <main id="main">
   <section class="hero wrap">
     <div class="hero-text">
-      <p class="chip">Non-commercial proof of concept</p>
-      <h1>Your Second&nbsp;Life wardrobe, in any browser</h1>
-      <p class="lead">Wearventory turns the inventory folders you choose into a wardrobe with pictures, tags and search. Pick something on your computer or phone, and your viewer puts it on.</p>
-      <p class="lead small">It exists to try out the <strong>draft</strong> Companion App Protocol, a proposed way for Second Life viewers to work with websites.</p>
+      <p class="chip">Showcase, not publicly available</p>
+      <h1>What a website could do with a Second&nbsp;Life viewer</h1>
+      <p class="lead">Wearventory is a demonstration of the <strong>draft</strong> Companion App Protocol, a proposed way for Second Life viewers to work with websites. It connects a web wardrobe to a viewer that implements the draft: folders shared from the inventory become outfits with pictures, tags and search, and choosing one in the browser makes the viewer put it on.</p>
+      <p class="lead small">It is not a service you can sign up for. It exists to test the draft and to show what others could build once the protocol matures and viewers support it.</p>
       <div class="actions">
         <a class="btn primary" href="https://github.com/anakima/companion-app-protocol">Read the protocol draft</a>
-        <a class="btn" href="#sync">See how it works</a>
+        <a class="btn" href="#sync">What it demonstrates</a>
       </div>
     </div>
     <div class="shots">
       <img class="desktop" src="images/desktop.webp" width="1069" height="919" alt="Wearventory on a computer: a grid of outfits with pictures and tags, next to a sidebar for filtering by tag.">
-      <img class="phone" src="images/mobile.webp" width="720" height="1560" alt="The same wardrobe on a phone, two outfits per row, each with buttons to wear it.">
+      <img class="phone" src="images/mobile.webp" width="720" height="1560" alt="Wearventory on a phone, two outfits per row, each with buttons to wear it.">
     </div>
   </section>
 
   <section id="sync" class="band">
     <div class="wrap">
       <div class="intro">
-        <h2>It keeps up with your inventory</h2>
-        <p>Unpack a new dress into a shared folder and it shows up in Wearventory by itself, ready to be tagged. Rename, move or sort things in your viewer and the wardrobe follows. After the first sync, only the folders that changed are read again.</p>
+        <h2>An app that keeps up with the inventory</h2>
+        <p>Through the protocol, an app can follow changes to the folders a resident shares with it. In Wearventory, a dress unpacked into a shared folder appears by itself, and renaming, moving or sorting things in the viewer is reflected right away. After the first sync, only the folders that changed are read again.</p>
       </div>
 
       <div class="split">
         <div class="card">
-          <h3>What is synchronized</h3>
+          <h3>What the protocol shares</h3>
           <ul class="tree" aria-label="Example of synchronized folders">
             <li><span class="folder">Outfits</span>
               <ul>
@@ -73,27 +73,27 @@
               </ul>
             </li>
           </ul>
-          <p>The structure: names, folders, item types and what you are wearing, and only from the folders you share.</p>
+          <p>Only the structure: names, folders, item types and what is being worn, and only from folders the resident chose to share.</p>
         </div>
         <div class="card">
           <h3>What stays in Second Life</h3>
           <ul class="plain">
             <li><strong>The items themselves.</strong> Meshes, animations, sounds and scripts are never transferred.</li>
             <li><strong>Asset IDs, creators and owners.</strong> The protocol does not send them.</li>
-            <li><strong>Your password.</strong> Wearventory never asks for it or receives it.</li>
+            <li><strong>The password.</strong> An app built on the protocol never asks for it or receives it.</li>
           </ul>
-          <p>Think of it as a catalogue of your closet, not a copy of it. No item can be duplicated, exported or given away through it, and wearing follows the same permissions as always.</p>
+          <p>The app sees a catalogue of the closet, not a copy of it. No item can be duplicated, exported or given away through it, and wearing follows the same permissions as always.</p>
         </div>
       </div>
-      <p class="note">Pictures are optional. You can upload your own, or allow your viewer to share the photos of your saved outfits and textures you have full permissions on.</p>
+      <p class="note">Pictures are optional. Wearventory accepts uploaded images, and the viewer can be allowed to share outfit photos and textures the resident has full permissions on.</p>
     </div>
   </section>
 
   <section id="control" class="wrap feature">
     <div>
-      <h2>You decide what it may do</h2>
-      <p>Every permission is a switch in your viewer, and all of them start turned off. You choose the folders, whether the app may change what you wear, and you can pause everything at once.</p>
-      <p>Your viewer opens the connection and checks each request. Version 1 of the protocol has no way to delete, move, give, buy or pay.</p>
+      <h2>The resident stays in control</h2>
+      <p>In the proposed design, every permission is a switch in the viewer, and all of them start turned off. The resident chooses which folders an app may see and whether it may change what they wear, and can pause everything at once.</p>
+      <p>The viewer opens the connection and checks each request. Version 1 of the protocol has no way to delete, move, give, buy or pay.</p>
     </div>
     <figure>
       <img src="images/permissions.webp" width="928" height="655" loading="lazy" alt="Prototype of a viewer's settings for companion apps, with a switch for each permission and a button to choose the shared folders.">
@@ -104,15 +104,16 @@
   <section id="wardrobe" class="band">
     <div class="wrap">
       <div class="intro">
-        <h2>Made for getting dressed</h2>
+        <h2>What Wearventory explores</h2>
+        <p>A wardrobe is a good test case, because it touches most of what the protocol can do. These are the ideas Wearventory tries out.</p>
       </div>
       <dl class="points">
-        <div><dt>Wears what fits your body</dt><dd>One folder often holds versions for many mesh bodies. Wearventory recognizes the body you have on from item names, and picks the matching version.</dd></div>
-        <div><dt>Finds things again</dt><dd>Sort with tags in as many levels as you like, such as <code>#clothes/dresses</code>, then combine them, search by name or shuffle for ideas.</dd></div>
-        <div><dt>Single items or whole outfits</dt><dd>Put on a complete look, add one accessory, or take off just the hat. You see what is worn as it changes.</dd></div>
-        <div><dt>Shares on your terms</dt><dd>Let a friend browse or dress you through a link. You set what each link allows, and can revoke it at any time.</dd></div>
+        <div><dt>Matching the body being worn</dt><dd>One folder often holds versions for many mesh bodies. Wearventory recognizes the body that is worn from item names, and picks the matching version.</dd></div>
+        <div><dt>Finding things again</dt><dd>Tags in as many levels as needed, such as <code>#clothes/dresses</code>, combined with each other, a search by name, or a shuffle for ideas.</dd></div>
+        <div><dt>Single items or whole outfits</dt><dd>Putting on a complete look, adding one accessory, or taking off just the hat, with what is worn updating as it changes.</dd></div>
+        <div><dt>Sharing with limits</dt><dd>Links that let a friend browse or dress someone, each with its own permissions, and revocable at any time.</dd></div>
       </dl>
-      <p class="thanks">Web wardrobes have been a much-loved part of Second Life for years, thanks to the people who built and looked after them. Wearventory is inspired by that work, and explores what a direct connection to the viewer could add.</p>
+      <p class="thanks">Web wardrobes have been a much-loved part of Second Life for years, thanks to the people who built and looked after them. Wearventory is inspired by that work, and explores what a direct connection to the viewer could add to apps like these.</p>
     </div>
   </section>
 
@@ -120,13 +121,13 @@
     <div>
       <p class="chip amber">Draft</p>
       <h2>The Companion App Protocol</h2>
-      <p>Wearventory shows what the protocol makes possible. The protocol itself is open to any viewer and any kind of app, and wardrobes are only one use.</p>
-      <p>It is work in progress: anything can still change, and it only works with a viewer that implements the draft.</p>
+      <p>The protocol is the actual subject here. It is meant for any viewer and any kind of app, and wardrobes are only one example of what could be built on it.</p>
+      <p>It is work in progress: anything can still change, and it only works with a viewer that implements the draft. Feedback from viewer and app developers is welcome.</p>
       <a class="btn primary" href="https://github.com/anakima/companion-app-protocol">Protocol draft on GitHub</a>
     </div>
     <div class="card">
-      <h3>A hobby project, not a product</h3>
-      <p>Wearventory is a non-commercial proof of concept. There is nothing to buy, no subscription and no advertising.</p>
+      <h3>A showcase, not a product</h3>
+      <p>Wearventory is a non-commercial proof of concept and is not available to the public. There is nothing to sign up for, download or buy. It exists only to test the draft and to show its possibilities.</p>
     </div>
   </section>
 </main>
@@ -134,7 +135,7 @@
 <footer>
   <div class="wrap">
     <p>Wearventory is an independent project. It is not affiliated with, endorsed or reviewed by Linden Lab. Second Life is a trademark of Linden Research, Inc.</p>
-    <p>The products and brands in the screenshots belong to their creators and are shown only to illustrate the app.</p>
+    <p>The products and brands in the screenshots belong to their creators and are shown only to illustrate Wearventory.</p>
   </div>
 </footer>
 </body>
